@@ -52,6 +52,10 @@ All notable changes follow Keep a Changelog and Semantic Versioning.
 
 ### Changed
 
+- List `LastWins` and `RightWins` explicitly in the duplicate and merge
+  switches for the Golib lint floor. Construction and merge results are
+  unchanged.
+
 - Clarify construction and callback ownership, exact versus approximate selection,
   adapter boundaries and resource-limit scope. Document existing default-limit
   transform failures and entry-array/surrogate decoding limitations without
