@@ -177,6 +177,8 @@ func NewTextWithOptions(options ConstructionOptions, entries ...Entry) (Text, er
 				return Text{}, ErrDuplicateLocale
 			case FirstWins:
 				continue
+			case LastWins:
+				// The assignment below replaces the earlier occurrence.
 			}
 		}
 		byLocale[key] = entry
@@ -573,6 +575,8 @@ func (t Text) MergeWithOptions(other Text, options MergeOptions) (Text, error) {
 					return Text{}, err
 				}
 				entry.Text = text
+			case RightWins:
+				// The assignment below replaces the receiver's entry.
 			}
 		}
 		entries[key] = entry
