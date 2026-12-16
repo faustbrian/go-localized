@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "nil-flow",
+      "path": "adapters/httpclient/httpclient_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "10e5d0b4d828a28d7ebd228b9725ca52eb104bea7ffd194d8aeb861bf113a14b",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "encoding/security_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "20ca600e94f4302a94b97e702b4e469af6aa3061e41ddfba28b2dcc8f6772298",
+      "count": 1
+    }
+  ]
+}
