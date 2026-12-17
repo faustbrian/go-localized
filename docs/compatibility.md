@@ -8,8 +8,8 @@ Localized v6 selects API Query v5, International v5, HTTP Client v3,
 Validation v3 and Wire v3, with Config v3 in tests and x/text v0.42.0; v5
 remains separately available. Clean-consumer qualification and maintained
 Tools adoption require separate evidence; main's module identity does not
-establish them. The v1–v5 API projections remain historical records, not proof
-of v6 compatibility; v6 uses `api/v6.txt`.
+establish them. CI checks v6 compatibility with apidiff against the pull
+request's base.
 
 | Component | Pinned baseline | Role |
 |---|---|---|
