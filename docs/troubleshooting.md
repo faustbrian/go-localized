@@ -39,8 +39,8 @@ distinguish SQL NULL.
 
 ## Hosted CI is unavailable
 
-Continue locally with `make check` and the bounded package gates. The hosted
-workflow supplies the PostgreSQL matrix and release-level verification. Do not
+Continue locally with `scripts/check.sh`, which runs the same checks as CI.
+Run `verification/check-postgres-matrix.sh` for the PostgreSQL 14–18 matrix. Do not
 describe a partial local run as release-ready.
 
 Choose the next guide in the [documentation index](README.md)

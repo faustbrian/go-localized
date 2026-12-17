@@ -16,11 +16,11 @@ Internal packages and non-releasable fixtures are intentionally excluded.
 | [`github.com/faustbrian/go-localized/v6`](../error.go) | Use for immutable localized text values, exact locale lookup, bounded construction, persistent transforms, merge policy, and canonical JSON. |
 | [`github.com/faustbrian/go-localized/v6/encoding`](../encoding/entries.go) | Use for the ordered entry-array encoding that preserves locale and localized-text boundaries. |
 | [`github.com/faustbrian/go-localized/v6/http`](../http/accept_language.go) | Use for bounded Accept-Language parsing and selection with explicit matching semantics. |
-| [`github.com/faustbrian/go-localized/v6/adapters/config`](../adapters/config/config.go) | Use to decode localized text through the Golib configuration contract. |
+| [`github.com/faustbrian/go-localized/v6/adapters/config`](../adapters/config/config.go) | Use to decode localized text through the go-config decoding contract. |
 | [`github.com/faustbrian/go-localized/v6/adapters/httpclient`](../adapters/httpclient/httpclient.go) | Use to add Accept-Language preferences to immutable HTTP-client request specifications and select localized responses. |
 | [`github.com/faustbrian/go-localized/v6/adapters/query`](../adapters/query/query.go) | Use for exact locale-aware values and predicates in API-query plans. |
 | [`github.com/faustbrian/go-localized/v6/adapters/validation`](../adapters/validation/validation.go) | Use for reusable localized-text validation and explicit Unicode normalization. |
-| [`github.com/faustbrian/go-localized/v6/adapters/wire`](../adapters/wire/wire.go) | Use to encode and decode localized text through bounded Golib wire formats. |
+| [`github.com/faustbrian/go-localized/v6/adapters/wire`](../adapters/wire/wire.go) | Use to encode and decode localized text through bounded go-wire formats. |
 | [`github.com/faustbrian/go-localized/v6/localizedtest`](../localizedtest/localizedtest.go) | Use in tests for deterministic localized fixtures and assertions. |
 | [`github.com/faustbrian/go-localized/v6/match`](../match/error.go) | Use for standards-aligned language matching and explicit application fallback plans. |
 | [`github.com/faustbrian/go-localized/v6/postgres`](../postgres/postgres.go) | Use for SQL values, rows, and pgx JSONB integration backed by caller-owned database resources. |
