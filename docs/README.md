@@ -55,6 +55,5 @@ The README is introductory. Where wording differs, the normative tables in
 - [Repository standards](repository-standards.md) — `docs/repository-standards.md`
 - [Security model](security.md) — `docs/security.md`
 - [Normative semantics](semantics.md) — `docs/semantics.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Specification decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [Troubleshooting](troubleshooting.md) — `docs/troubleshooting.md`
